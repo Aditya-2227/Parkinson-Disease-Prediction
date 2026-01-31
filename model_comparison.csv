@@ -1,0 +1,5 @@
+Model,Accuracy
+Random Forest,0.9230769230769231
+Gradient Boosting,0.9230769230769231
+SVM,0.9230769230769231
+Logistic Regression,0.9230769230769231
